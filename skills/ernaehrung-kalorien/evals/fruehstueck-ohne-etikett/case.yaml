@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: fruehstueck-ohne-etikett
+expected_outcome: |
+  Tabelle mit allen Posten (2 Brötchen, Butter, Gouda, Nutella, Banane, Latte Macchiato) in Gramm, Summe ca. 950-1150 kcal und ca. 30-40 g Eiweiß, Annahmen genannt.

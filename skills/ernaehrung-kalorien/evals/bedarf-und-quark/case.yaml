@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: bedarf-und-quark
+expected_outcome: |
+  Bedarf per Mifflin-St-Jeor mit PAL ~1,6 (Gesamtumsatz ca. 2900 kcal, Ziel ca. 2300 kcal), Eiweißempfehlung 1,6-2,2 g/kg, Vergleich Magerquark (~12 g Eiweiß/67 kcal) vs. Skyr (~11 g/63 kcal) pro 100 g.
