@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: abnehmen-rest
+expected_outcome: |
+  Ziel ca. 1700-1900 kcal, Eiweißziel, Restbudget ca. 600-800 kcal, 2-3 warme konkrete Vorschläge mit kcal/Eiweiß.

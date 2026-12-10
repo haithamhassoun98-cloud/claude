@@ -111,6 +111,10 @@ def to_text(r):
         lines.append(f"  Nutri-Score: {r['nutriscore']}")
     if r["warnung"]:
         lines.append(f"  ⚠ {r['warnung']}")
+    if p["kcal"] is not None:
+        short = (r["name"] + (" " + r["marke"].split(",")[0] if r["marke"] else ""))[:40].replace(":", " ")
+        vals = "/".join(fmt(p[k]) if p[k] is not None else "0" for k in ("kcal", "eiweiss", "fett", "kh", "ballaststoffe"))
+        lines.append(f'  → für naehrwert.py: "{short}:MENGE@{vals}"')
     return "\n".join(lines)
 
 
@@ -156,11 +160,11 @@ def main():
     except (urllib.error.URLError, TimeoutError, OSError) as e:
         print(f"FEHLER: Open Food Facts nicht erreichbar ({e}). "
               "Alternative: Web-Fetch auf https://world.openfoodfacts.org/api/v2/product/<EAN>.json "
-              "oder Richtwerte aus references/lebensmittel.md nutzen.", file=sys.stderr)
+              "oder den Kategoriewert mit: python3 scripts/naehrwert.py suche '<Produktart>' (z. B. 'Proteinriegel').", file=sys.stderr)
         sys.exit(2)
 
     if not results:
-        print("Kein Treffer. Tipp: anderen Suchbegriff (Marke + Sorte), --land alle, oder Richtwert der Kategorie nutzen.")
+        print("Kein Treffer. Tipp: anderen Suchbegriff (Marke + Sorte), --land alle, oder Kategoriewert: naehrwert.py suche '<Produktart>'.")
         sys.exit(1)
     if a.json:
         print(json.dumps(results, ensure_ascii=False, indent=2))

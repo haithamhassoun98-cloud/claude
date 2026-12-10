@@ -1,0 +1,121 @@
+name;synonyme;kategorie;portion;gramm;kcal_min;kcal_max;eiweiss;fett;kh
+Döner Kebab (Brot);Döner,Kebab,Dönerbrot,Döner Kebap;Imbiss & Fast Food;1 Stück ~400 g;;650;850;38;30;70
+Dürüm / Yufka;Dürüm,Yufka,Döner Wrap,Dürüm Döner;Imbiss & Fast Food;1 Stück ~400 g;;650;850;38;30;70
+Dönerteller mit Pommes;Dönerteller,Dönerbox,Döner Box;Imbiss & Fast Food;~550 g;;950;1200;45;55;90
+Lahmacun mit Salat;Lahmacun,türkische Pizza;Imbiss & Fast Food;1 Stück;;400;500;18;14;60
+Falafel im Brot;Falafel Sandwich,Falafel Dürüm;Imbiss & Fast Food;1 Stück;;550;700;18;25;75
+Currywurst;Currywurst;Imbiss & Fast Food;1 Wurst mit Soße;;400;500;14;32;18
+Currywurst mit Pommes;Currywurst Pommes,Curry Pommes;Imbiss & Fast Food;1 Portion;;750;900;18;48;70
+Pommes rot-weiß;Pommes Schranke,Pommes Mayo Ketchup,Pommes rot weiss;Imbiss & Fast Food;200 g + Ketchup & Mayo;;700;800;8;45;80
+Bratwurst im Brötchen;Bratwurstsemmel,Rostbratwurst im Brötchen,Bratwurst Brötchen,Thüringer im Brötchen;Imbiss & Fast Food;1 Stück;;400;480;16;27;30
+Leberkässemmel;Leberkäsbrötchen,Fleischkäsebrötchen,LKW,Leberkässemmel;Imbiss & Fast Food;1 Stück (130 g LK);;500;550;18;36;32
+Fischbrötchen (Matjes/Bismarck);Fischbrötchen,Matjesbrötchen;Imbiss & Fast Food;1 Stück;;300;380;15;17;28
+Backfischbrötchen;Backfisch Brötchen;Imbiss & Fast Food;1 Stück;;450;550;18;24;45
+Frikadellenbrötchen;Bulettenbrötchen,Fleischpflanzerlsemmel;Imbiss & Fast Food;1 Stück;;380;450;17;19;38
+Hamburger (einfach);Hamburger;Imbiss & Fast Food;1 Stück;;250;300;13;10;30
+Cheeseburger;Cheeseburger;Imbiss & Fast Food;1 Stück;;300;330;16;13;32
+Big Burger (2 Patties, Soße);Big Mac,Whopper,Doppelburger;Imbiss & Fast Food;1 Stück;;500;600;27;27;44
+Restaurant-Burger mit Pommes;Burger mit Pommes,Burger Restaurant;Imbiss & Fast Food;1 Teller;;1000;1400;45;60;95
+Chicken Nuggets;Nuggets,Chicken McNuggets;Imbiss & Fast Food;6 Stück;;250;300;15;16;16
+Pizza Margherita;Pizza,Margherita;Imbiss & Fast Food;1 Pizza ~350 g;;750;900;32;26;110
+Pizza Salami;Salamipizza,Pizza Schinken,Pizza Tonno;Imbiss & Fast Food;1 Pizza ~380 g;;900;1050;40;40;110
+Flammkuchen klassisch;Flammkuchen,Tarte flambée,Flammekueche;Imbiss & Fast Food;1 Stück;;700;900;25;40;75
+Gyros-Teller mit Pommes & Tzatziki;Gyros,Gyrosteller,Gyros Pita;Imbiss & Fast Food;1 Teller;;1100;1400;55;70;85
+Käsebrötchen;Käsesemmel,Käseweckle;Bäckerei-Snacks;1 Stück;;280;330;14;12;30
+Schinken-Käse-Brötchen;Schinkenbrötchen,Schinken-Käse-Semmel;Bäckerei-Snacks;1 Stück;;320;380;18;14;32
+Mettbrötchen (mit Zwiebeln);Mettbrötchen,Hackepeterbrötchen;Bäckerei-Snacks;1 Hälfte;;180;220;11;10;15
+Belegtes Laugenbrötchen;Laugenbrötchen belegt,belegte Brezel;Bäckerei-Snacks;1 Stück;;350;450;15;17;42
+Käse-Laugenstange (überbacken);Käselaugenstange,Käsestange;Bäckerei-Snacks;1 Stück;;330;380;14;11;45
+Butterbrezel;Butterbreze,Butterbrezn;Bäckerei-Snacks;1 Stück (100 g);;320;360;8;12;47
+Schoko-Croissant;Schokocroissant,Pain au chocolat,Schoggigipfeli;Bäckerei-Snacks;1 Stück;;330;380;6;19;38
+Puddingbrezel / Puddingteilchen;Puddingbrezel,Puddingteilchen,Vanilleplunder;Bäckerei-Snacks;1 Stück;;350;420;6;18;46
+Zimtschnecke;Zimtschnecke,Franzbrötchen (Bäcker);Bäckerei-Snacks;1 Stück;;350;450;6;16;52
+Quarkbällchen;Quarkbällchen,Topfenbällchen;Bäckerei-Snacks;1 Stück (25 g);;90;110;2;5;11
+Mohnschnecke / Nussschnecke;Mohnschnecke,Nussschnecke,Nussbeugel;Bäckerei-Snacks;1 Stück;;400;480;7;22;50
+Laugen-Croissant;Laugencroissant,Laugengipfeli;Bäckerei-Snacks;1 Stück;;280;330;6;16;30
+Brezel mit Obazda;Obazda mit Brezn;Bäckerei-Snacks;1 Brezel + 60 g;;450;500;16;17;55
+Schnitzel Wiener Art mit Pommes;Schnitzel mit Pommes,Schnitzel Pommes,Schnipo;Deutsche & österreichische Hausmannskost (Restaurantportion);1 Teller;;1000;1250;45;60;85
+Jägerschnitzel mit Spätzle;Jägerschnitzel,Rahmschnitzel,Zigeunerschnitzel,Paprikaschnitzel;Deutsche & österreichische Hausmannskost (Restaurantportion);1 Teller;;1000;1200;45;50;95
+Wiener Schnitzel (Kalb) mit Kartoffelsalat;Wiener Schnitzel Teller,Wiener Schnitzel mit Kartoffelsalat Teller;Deutsche & österreichische Hausmannskost (Restaurantportion);1 Teller;;850;1050;42;50;60
+Schweinebraten mit Knödel & Soße;Schweinsbraten,Schweinebraten Knödel,Krustenbraten mit Knödel;Deutsche & österreichische Hausmannskost (Restaurantportion);1 Teller;;900;1150;50;50;75
+Rinderroulade mit Rotkohl & Klößen;Rouladen,Rinderroulade;Deutsche & österreichische Hausmannskost (Restaurantportion);1 Teller;;850;1000;45;40;80
+Sauerbraten mit Klößen;Sauerbraten;Deutsche & österreichische Hausmannskost (Restaurantportion);1 Teller;;800;950;45;30;90
+Gulasch mit Nudeln/Knödel;Gulasch mit Nudeln,Gulasch mit Knödel,Saftgulasch Teller;Deutsche & österreichische Hausmannskost (Restaurantportion);1 Teller;;750;900;40;32;75
+Käsespätzle mit Röstzwiebeln;Kässpätzle,Käsknöpfle,Kasnocken,Käsespätzle;Deutsche & österreichische Hausmannskost (Restaurantportion);1 Teller ~400 g;;900;1100;35;50;85
+Maultaschen in Brühe;Maultaschen,Maultaschensuppe;Deutsche & österreichische Hausmannskost (Restaurantportion);3 Stück;;450;550;22;18;55
+Geschmälzte Maultaschen;gebratene Maultaschen,Maultaschen mit Ei;Deutsche & österreichische Hausmannskost (Restaurantportion);3 Stück + Zwiebeln;;650;800;25;35;60
+Kartoffelpuffer mit Apfelmus;Reibekuchen mit Apfelmus,Reiberdatschi;Deutsche & österreichische Hausmannskost (Restaurantportion);3 Stück;;600;750;8;32;70
+Bratkartoffeln mit Spiegelei;Bratkartoffeln mit Ei,Strammer Max (ähnlich);Deutsche & österreichische Hausmannskost (Restaurantportion);1 Teller;;650;800;20;40;55
+Königsberger Klopse mit Kartoffeln;Königsberger Klopse;Deutsche & österreichische Hausmannskost (Restaurantportion);1 Teller;;700;850;35;38;55
+Eintopf (Linsen/Erbsen) mit Würstchen;Linseneintopf,Erbseneintopf,Linsen mit Spätzle,Eintopf;Deutsche & österreichische Hausmannskost (Restaurantportion);1 Teller 450 ml;;500;650;28;25;45
+Schweinshaxe mit Knödel;Schweinshaxe,Haxe,Stelze,Eisbein;Deutsche & österreichische Hausmannskost (Restaurantportion);1 Teller;;1400;1800;85;95;60
+Halbes Hähnchen (Grill);Halbes Hendl,halbes Hähnchen,Grillhendl;Deutsche & österreichische Hausmannskost (Restaurantportion);~400 g mit Knochen;;600;750;60;42;0
+Weißwurstfrühstück;Weißwurstfrühstück;Deutsche & österreichische Hausmannskost (Restaurantportion);2 Würste, Brezel, Senf;;750;850;25;48;55
+Kaiserschmarrn mit Apfelmus;Kaiserschmarrn,Schmarrn;Deutsche & österreichische Hausmannskost (Restaurantportion);1 Portion;;700;900;18;28;105
+Germknödel mit Vanillesoße;Germknödel,Dampfnudel,Hefeklöße;Deutsche & österreichische Hausmannskost (Restaurantportion);1 Stück;;650;800;15;25;100
+Spaghetti Bolognese;Spaghetti Bolognese,Bolo,Nudeln mit Hackfleischsoße;Deutsche & österreichische Hausmannskost (Restaurantportion);1 Teller (125 g Nudeln);;700;850;35;25;95
+Lasagne;Lasagne;Deutsche & österreichische Hausmannskost (Restaurantportion);1 Portion 350 g;;550;700;30;32;45
+Caesar Salad mit Hähnchen;Caesar Salad,Salat mit Hähnchen;Deutsche & österreichische Hausmannskost (Restaurantportion);1 Teller;;450;650;35;30;20
+Gemischter Salat mit Dressing;Beilagensalat,gemischter Salat;Deutsche & österreichische Hausmannskost (Restaurantportion);Beilage;;100;180;2;10;6
+Mensa-Tagesgericht mit Fleisch;Mensa,Kantine,Tagesgericht;Kantine / Mensa / Fertiggerichte;1 Teller;;700;950;35;35;80
+Vegetarisches Tagesgericht;Mensa vegetarisch,Kantine vegetarisch;Kantine / Mensa / Fertiggerichte;1 Teller;;550;800;18;25;80
+Tiefkühlpizza (ganze);TK-Pizza,Ristorante,Steinofenpizza;Kantine / Mensa / Fertiggerichte;350–400 g;;800;1000;32;35;100
+Fertig-Lasagne;Fertiglasagne;Kantine / Mensa / Fertiggerichte;400 g;;550;650;28;28;52
+Instant-Nudeln;Yum Yum,Ramen Instant,Instantnudeln;Kantine / Mensa / Fertiggerichte;1 Packung;;350;450;8;16;52
+Kaffee mit Milch (Schuss);Kaffee mit Milch,Melange (klein);Kaffee & Getränke (Café / Bäcker);200 ml;;15;25;1;1;1.5
+Cappuccino (Vollmilch);Cappuccino,Cappu;Kaffee & Getränke (Café / Bäcker);200 ml;;80;110;5;5;7
+Latte Macchiato (Vollmilch);Latte Macchiato,Latte;Kaffee & Getränke (Café / Bäcker);300 ml;;130;170;8;8;11
+Milchkaffee / Café Latte;Milchkaffee,Café au lait,Melange,Caffè Latte,Schale Gold;Kaffee & Getränke (Café / Bäcker);300 ml;;120;160;7;7;10
+Heiße Schokolade mit Sahne;Kakao mit Sahne,Heiße Schoki;Kaffee & Getränke (Café / Bäcker);250 ml;;300;400;9;16;38
+Flat White (Hafermilch);Flat White;Kaffee & Getränke (Café / Bäcker);200 ml;;70;100;1;3;11
+Glühwein;Glühwein,Punsch;Kaffee & Getränke (Café / Bäcker);200 ml;;180;250;0;0;22
+Cocktail mit Saft/Sirup (z. B. Caipirinha);Cocktail,Caipirinha,Mojito,Hugo,Sex on the Beach;Kaffee & Getränke (Café / Bäcker);1 Glas;;220;300;0;0;25
+Kugel Eis (Eisdiele);Kugel Eis,Eiskugel;Süßes unterwegs;1 Kugel ~60 g;;100;140;2;6;15
+Waffel mit Puderzucker;Waffel;Süßes unterwegs;1 Stück;;250;320;5;13;33
+Crêpe mit Nutella;Crepe Nutella,Crêpe;Süßes unterwegs;1 Stück;;400;500;8;18;55
+Gebrannte Mandeln;gebrannte Mandeln;Süßes unterwegs;100 g Tüte;;500;550;15;30;45
+Lebkuchen (Elisen);Elisenlebkuchen Stück;Süßes unterwegs;1 Stück 75 g;;280;330;5;13;38
+Christstollen;Stollen Scheibe;Süßes unterwegs;1 Scheibe 50 g;;190;220;3;8;28
+Wiener Schnitzel mit Pommes/Reis (AT);Schnitzel mit Reis;Hausmannskost AT/CH;1 Teller;;900;1150;45;50;80
+Zürcher Geschnetzeltes mit Rösti;Züri Gschnätzlets,Geschnetzeltes;Hausmannskost AT/CH;1 Teller;;900;1150;40;60;60
+Käsefondue;Fondue;Hausmannskost AT/CH;1 Portion (200 g Käse + Brot);;1000;1300;55;60;75
+Raclette (Abend);Raclette Essen;Hausmannskost AT/CH;1 Portion (200 g Käse, Kartoffeln);;900;1200;50;60;60
+Älplermagronen;Älplermakronen,Älplermagrone;Hausmannskost AT/CH;1 Teller;;800;1000;30;45;75
+Tafelspitz mit Beilagen;Tafelspitz,Siedfleisch;Hausmannskost AT/CH;1 Teller;;650;850;50;25;55
+Gulaschsuppe;Gulaschsuppe;Hausmannskost AT/CH;1 Teller 350 ml;;300;450;20;18;20
+Frittatensuppe;Flädlesuppe,Flädlisuppe;Hausmannskost AT/CH;1 Teller;;150;250;7;8;18
+Leberknödelsuppe;Leberknödelsuppe,Leberspätzlesuppe;Hausmannskost AT/CH;1 Teller;;250;350;14;13;22
+Kaspressknödel;Kaspressknödel;Hausmannskost AT/CH;2 Stück;;450;600;20;28;35
+Topfenknödel;Quarkknödel,Topfenknödel;Hausmannskost AT/CH;3 Stück mit Butterbröseln;;500;700;20;25;60
+Schweinsbraten mit Sauerkraut & Knödel (AT/BY);Schweinsbraten mit Kraut;Hausmannskost AT/CH;1 Teller;;950;1200;50;55;75
+Labskaus mit Spiegelei;Labskaus;Hausmannskost AT/CH;1 Teller;;650;800;35;30;55
+Grünkohl mit Pinkel & Kartoffeln;Grünkohl mit Pinkel,Kohl und Pinkel;Hausmannskost AT/CH;1 Teller;;900;1200;35;65;55
+Himmel und Ääd;Himmel und Erde,Blutwurst mit Püree;Hausmannskost AT/CH;1 Teller;;700;900;22;40;60
+Saumagen mit Sauerkraut;Saumagen;Hausmannskost AT/CH;1 Teller;;800;1000;35;50;45
+Brathering mit Bratkartoffeln;Brathering;Hausmannskost AT/CH;1 Teller;;700;900;30;40;50
+Kartoffelsuppe mit Würstchen;Kartoffelsuppe;Hausmannskost AT/CH;1 Teller 400 ml;;400;550;15;25;35
+Dampfnudeln mit Vanillesoße;Dampfnudel,Rohrnudel;Hausmannskost AT/CH;2 Stück;;600;800;15;22;95
+Pizza Funghi / Prosciutto;Pizza Schinken Pilze,Pizza Prosciutto,Pizza Funghi;Imbiss & Fast Food;1 Pizza ~380 g;;850;1000;40;32;110
+Pizza vom Lieferdienst (groß, belegt);Lieferpizza,Familienpizza Stück;Imbiss & Fast Food;1 Pizza 30 cm;;1000;1400;45;45;130
+Sushi (Maki/Nigiri gemischt);Sushi;Imbiss & Fast Food;12 Stück;;450;600;20;8;85
+Bowl (Poke/Buddha);Poke Bowl,Buddha Bowl,Bowl;Imbiss & Fast Food;1 Bowl;;550;800;30;25;70
+Asia-Box gebratene Nudeln mit Hähnchen;Asia Box,gebratene Nudeln,Bami Goreng,Nasi Goreng;Imbiss & Fast Food;1 Box;;650;850;30;25;90
+Ente kross mit Reis;Ente süßsauer,Knusprige Ente;Imbiss & Fast Food;1 Teller;;900;1200;35;50;90
+Curry (indisch) mit Reis;Chicken Tikka Masala,Butter Chicken,Curry mit Reis;Imbiss & Fast Food;1 Teller;;800;1100;35;40;90
+Burrito;Burrito;Imbiss & Fast Food;1 Stück;;700;1000;35;30;90
+Wrap (belegt, Bäcker/Café);Wrap belegt,Chicken Wrap;Imbiss & Fast Food;1 Stück;;400;550;22;18;45
+Sandwich / Panini;Panini,Sandwich,Ciabatta belegt;Imbiss & Fast Food;1 Stück;;400;600;22;20;50
+Hot Dog;Hotdog,Hot Dog dänisch;Imbiss & Fast Food;1 Stück;;300;450;12;18;30
+Rostbratwürstchen mit Kraut;Nürnberger mit Kraut,6 Nürnberger;Imbiss & Fast Food;6 Stück + Kraut;;500;600;20;45;8
+Bratwurst mit Pommes;Bratwurst Pommes;Imbiss & Fast Food;1 Portion;;750;900;20;50;65
+Kebab-Pizza / Pide;Pide,Pide mit Käse;Imbiss & Fast Food;1 Stück;;700;950;35;30;85
+Kartoffelsalat mit Würstchen;Würstchen mit Kartoffelsalat;Hausmannskost AT/CH;1 Teller;;650;800;18;45;45
+Spiegelei mit Speck & Brot (Bauernfrühstück);Bauernfrühstück;Hausmannskost AT/CH;1 Teller;;650;850;28;45;40
+Müsli mit Milch;Müsli Schale,Cornflakes mit Milch;Frühstück;1 Schale (60 g + 200 ml);;330;420;12;10;55
+Porridge mit Obst;Porridge,Haferbrei,Overnight Oats;Frühstück;1 Schale;;350;450;12;10;60
+Hotelfrühstück / Brunch (normal);Frühstücksbuffet,Brunch;Frühstück;1 Teller;;700;1100;30;45;70
+Spritzgebäck / Plätzchen;Plätzchen,Kekse,Weihnachtsplätzchen,Guetzli,Kekserl;Süßes unterwegs;5 Stück (50 g);;220;260;3;12;30
+Mozartkugel;Mozartkugel;Süßes unterwegs;1 Stück;;95;105;1;5.5;11
+Glas Federweißer mit Zwiebelkuchen;Zwiebelkuchen mit Federweißer;Hausmannskost AT/CH;1 Stück + 0,2 l;;450;600;12;25;50
+Strammer Max;Strammer Max;Hausmannskost AT/CH;1 Portion;;450;550;25;28;27
+Toast Hawaii;Toast Hawaii;Hausmannskost AT/CH;2 Stück;;450;550;25;20;45

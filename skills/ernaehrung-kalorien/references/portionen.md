@@ -1,82 +1,8 @@
-# Portionsgrößen, Stückgewichte & Umrechnungen
+# Mengen richtig einschätzen
 
-Gewichte = **essbarer Anteil** (ohne Schale/Kerne/Knochen), sofern nicht anders angegeben.
-Bei "klein/groß" ohne Angabe: mittel annehmen und dazusagen.
-
-## Obst (pro Stück)
-
-| Stück | klein | mittel | groß |
-|---|---:|---:|---:|
-| Apfel | 110 g | 150 g | 200 g |
-| Birne | 120 g | 160 g | 210 g |
-| Banane (ohne Schale) | 90 g | 120 g | 150 g |
-| Orange (ohne Schale) | 110 g | 150 g | 200 g |
-| Mandarine / Clementine | 50 g | 70 g | 90 g |
-| Kiwi (ohne Schale) | 60 g | 75 g | 90 g |
-| Pfirsich / Nektarine | 100 g | 140 g | 180 g |
-| Aprikose | | 40 g | |
-| Pflaume / Zwetschge | | 30 g | |
-| Mango (Fruchtfleisch) | | 300 g | |
-| Avocado (Fruchtfleisch) | 100 g | 140 g | 180 g |
-| Erdbeere | | 15 g | |
-| Handvoll Beeren / Trauben | | 80 g | |
-| Schale Beeren (Supermarkt) | | 250 g (Heidelbeeren oft 125 g) | |
-| Scheibe Melone | | 200–250 g | |
-| Dattel (getrocknet) | | 8 g (Medjool 20 g) | |
-
-## Gemüse (pro Stück)
-
-| Stück | Gewicht |
-|---|---:|
-| Tomate, mittel | 100 g |
-| Cherrytomate | 15 g |
-| Gurke, ganze Salatgurke | 400 g |
-| Paprika | 150 g |
-| Karotte, mittel | 80 g |
-| Zucchini | 250 g |
-| Zwiebel, mittel | 80 g |
-| Knoblauchzehe | 4 g |
-| Brokkoli, ganzer Kopf | 400 g (Röschen ~300 g) |
-| Blumenkohl, ganzer Kopf | 800 g |
-| Kartoffel, mittel | 100 g (klein 60 g, groß 180 g) |
-| Süßkartoffel, mittel | 250 g |
-| Champignon, mittel | 20 g |
-| Portion Salat (Beilage) | 50–80 g |
-| Portion Gemüse (Beilage) | 150–200 g |
-
-## Brot & Backwaren
-
-| Stück | Gewicht |
-|---|---:|
-| Brötchen / Semmel | 55 g |
-| Körner- / Vollkornbrötchen | 70 g |
-| Laugenbrezel | 85 g (große Bäckerbrezel bis 120 g) |
-| Laugenstange | 80 g |
-| Croissant | 60 g |
-| Scheibe Brot (Mischbrot, Laib) | 45–50 g |
-| Scheibe Vollkornbrot (abgepackt) | 50 g |
-| Scheibe Toast | 25 g (Sandwich-Toast 35 g) |
-| Scheibe Knäckebrot | 10–12 g |
-| Baguette, ganz | 250 g |
-| Franzbrötchen | 90 g |
-| Berliner | 80 g |
-| Stück Kuchen (Blech) | 100–130 g |
-| Stück Torte | 120–150 g |
-
-## Milchprodukte, Käse, Wurst, Eier
-
-| Portion | Gewicht |
-|---|---:|
-| Glas Milch | 200 ml |
-| Becher Joghurt | 150 g (groß 500 g) |
-| Becher Skyr | 150 g / 450 g |
-| Packung Quark | 250 g / 500 g |
-| Scheibe Käse | 20–25 g |
-| Scheibe Wurst / Schinken | 15–20 g |
-| Scheibe Salami | 8–10 g |
-| Ei Größe S / M / L / XL (ohne Schale) | 45 / 53 / 60 / 68 g |
-| Bratwurst / Wiener / Weißwurst | 100–120 / 50 / 80 g |
-| Scheibe Leberkäse (Semmel) | 100–150 g |
+Die konkreten Stückgewichte (Apfel, Semmel, Scheibe Gouda, EL Öl, Halbe Bier …) stehen in
+`data/portionen.csv` und werden von `naehrwert.py` automatisch genutzt. Hier steht das Wissen,
+das man *zum Deuten* der Angaben braucht.
 
 ## Belegte Brötchen & Brote (übliche Mengen)
 
@@ -92,47 +18,9 @@ Gilt pro **ganzem Brötchen** (= 2 belegte Hälften) bzw. pro **Scheibe Brot**:
 | Frischkäse / Quark | 30–40 g | 20–25 g |
 | Leberwurst / Mett | 40–50 g | 25 g |
 
-Wenn der Nutzer "mit Butter und Käse" sagt, nimm die mittleren Werte und nenne sie als Annahme.
+"Ein Brötchen mit Butter und Käse" → 1 Brötchen, 10 g Butter, 2 Scheiben Käse. Annahme nennen.
 
-## Fleisch, Fisch, Sättigungsbeilagen (übliche Portion)
-
-| Portion | Gewicht |
-|---|---:|
-| Fleisch / Fisch (Hauptgericht, roh) | 150 g (Restaurant 180–250 g) |
-| Hähnchenbrustfilet (1 Stück) | 150–200 g |
-| Schnitzel | 150 g roh |
-| Nudeln (trocken) pro Person | 100–125 g |
-| Reis (trocken) pro Person | 70–80 g |
-| Kartoffeln pro Person | 200–250 g |
-| Pommes (Imbiss, kleine / große Portion) | 125 / 200 g |
-| Haferflocken (Müsli-Portion) | 40–60 g |
-
-## Löffel & Haushaltsmaße
-
-| Maß | Gewicht |
-|---|---:|
-| EL Öl | 10 g |
-| TL Öl | 4 g |
-| Schuss Öl in der Pfanne | 10–15 g |
-| EL Butter / Margarine | 15 g |
-| Butter aufs Brot (dünn / normal) | 5 / 10 g |
-| EL Zucker / Honig | 15 g / 20 g |
-| TL Zucker | 5 g |
-| EL Mehl / Haferflocken | 10 g / 8 g |
-| EL Nuss-Nougat-Creme / Marmelade | 20 g |
-| EL Erdnussbutter | 16 g |
-| EL Quark / Joghurt | 25 g |
-| EL Sahne | 15 g |
-| Handvoll Nüsse | 25–30 g |
-| Tasse (Kaffee) | 150 ml |
-| Becher / Mug | 250–300 ml |
-| Glas Wasser / Saft | 200–250 ml |
-| Weinglas | 150–200 ml |
-| Flasche Bier | 330 / 500 ml |
-| Maß Bier | 1000 ml |
-| Schnapsglas | 20 ml (doppelt 40 ml) |
-
-## Gar-Umrechnungen (Gewicht ändert sich)
+## Roh oder gegart?
 
 | Lebensmittel | roh → gegart |
 |---|---|
@@ -146,12 +34,25 @@ Wenn der Nutzer "mit Butter und Käse" sagt, nimm die mittleren Werte und nenne 
 | Kartoffeln (gekocht) | × 1,0 |
 | Spinat / Pilze (gedünstet) | × 0,5 |
 
-Wenn unklar, ob roh oder gegart gewogen wurde: Nudeln/Reis meistens trocken (Packungsangabe),
-Fleisch meistens roh. Annahme nennen.
+Faustregel: Nudeln/Reis/Haferflocken werden meist **trocken** gewogen (Packungsangabe, "125 g
+Nudeln"), Fleisch meist **roh**. Wer "eine Portion Nudeln" auf dem Teller beschreibt, meint gegart.
+In der Datenbank gibt es für Nudeln, Reis und Linsen beide Varianten – die passende wählen.
 
-## Fett beim Zubereiten
-Nicht vergessen – oft der größte "versteckte" Posten:
-- Anbraten in der Pfanne: ~10 g Öl pro Portion (davon bleibt ca. 70–80 % im Essen)
-- Paniertes Schnitzel gebraten: nimmt 10–15 g Fett auf
-- Frittiertes: siehe Richtwerte (bereits enthalten)
-- Salatdressing mit Öl: 10–15 g Öl pro Portion
+## Fett beim Zubereiten – der häufigste vergessene Posten
+- Anbraten in der Pfanne: ~10 g Öl pro Portion (davon bleiben ca. 70–80 % im Essen)
+- Paniertes Schnitzel selbst gebraten: nimmt 10–15 g Fett auf (in "Schnitzel paniert (gebraten)" schon enthalten)
+- Gemüse "mit Butter" / Bratkartoffeln: 10–15 g Fett pro Portion
+- Salatdressing mit Öl: 10–15 g Öl pro Portion; Joghurtdressing ~40 kcal
+- Sahnesoße: 100 ml Soße mit Sahne ≈ 150–250 kcal
+
+Wenn der Nutzer "angebraten" oder "in der Pfanne" sagt und kein Fett nennt: 1 EL Öl ergänzen und als Annahme nennen.
+
+## Wenn "klein / groß" fehlt
+Immer **mittel** annehmen. Bei Männern mit Sportziel und "großem Hunger" eher die größere
+Portion, aber nie stillschweigend – Annahme nennen, dann kann der Nutzer korrigieren.
+
+## Regionale Maße (AT/CH/DE)
+- Bier: Halbe = 0,5 l, Maß = 1 l, Seidel (AT) = 0,3 l, Krügerl (AT) = 0,5 l, Stange (CH/Kölsch) = 0,2–0,3 l
+- Wein: Achterl = 0,125 l, Viertel(e) = 0,25 l, Schoppen = 0,25 l (Pfalz: 0,5 l!)
+- Gespritzter (AT) = Wein + Soda 1:1 → kcal halbieren
+- Stamperl / Pinnchen / Kurzer = 2 cl

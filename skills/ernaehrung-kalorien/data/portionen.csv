@@ -1,0 +1,436 @@
+name;einheit;gramm
+*;el;15
+*;tl;5
+*;handvoll;30
+*;prise;0.5
+*;schuss;10
+*;portion;150
+*;glas;200
+*;tasse;150
+*;becher;250
+*;flasche;500
+*;dose;330
+*;schale;250
+Apfel;stück;150
+Apfel;klein;110
+Apfel;mittel;150
+Apfel;groß;200
+Birne;stück;160
+Birne;klein;120
+Birne;mittel;160
+Birne;groß;210
+Banane;stück;120
+Banane;klein;90
+Banane;mittel;120
+Banane;groß;150
+Orange;stück;150
+Orange;klein;110
+Orange;mittel;150
+Orange;groß;200
+Mandarine;stück;70
+Grapefruit;stück;250
+Zitrone (Saft);stück;40
+Kiwi;stück;75
+Weintrauben;handvoll;80
+Weintrauben;schale;500
+Erdbeeren;stück;15
+Erdbeeren;handvoll;100
+Erdbeeren;schale;250
+Himbeeren;handvoll;80
+Himbeeren;schale;125
+Heidelbeeren;handvoll;80
+Heidelbeeren;schale;125
+Brombeeren;schale;125
+Kirschen, süß;stück;8
+Kirschen, süß;handvoll;100
+Pflaumen;stück;30
+Pfirsich;stück;140
+Aprikose;stück;40
+Mango;stück;300
+Ananas;scheibe;80
+Ananas;stück;900
+Wassermelone;scheibe;250
+Honigmelone;scheibe;200
+Avocado;stück;140
+Avocado;klein;100
+Avocado;groß;180
+Granatapfel (Kerne);stück;150
+Rosinen;handvoll;30
+Datteln, getrocknet;stück;8
+Feigen, getrocknet;stück;20
+Aprikosen, getrocknet;stück;8
+Gurke;stück;400
+Gurke;scheibe;7
+Tomate;stück;100
+Tomate;klein;60
+Tomate;groß;150
+Cherrytomaten;stück;15
+Cherrytomaten;handvoll;100
+Paprika, rot;stück;150
+Paprika, grün;stück;150
+Karotte;stück;80
+Karotte;klein;50
+Karotte;groß;120
+Zucchini;stück;250
+Aubergine;stück;300
+Brokkoli;stück;400
+Brokkoli;kopf;400
+Blumenkohl;kopf;800
+Blumenkohl;stück;800
+Kohlrabi;stück;250
+Zwiebel;stück;80
+Zwiebel;klein;50
+Zwiebel;groß;130
+Knoblauch;zehe;4
+Knoblauch;stück;4
+Frühlingszwiebel;stück;15
+Champignons;stück;20
+Champignons;handvoll;80
+Radieschen;stück;10
+Kopfsalat;portion;60
+Feldsalat;portion;50
+Feldsalat;handvoll;30
+Rucola;handvoll;20
+Spinat;portion;200
+Süßkartoffel;stück;250
+Kartoffeln, roh/gekocht;stück;100
+Kartoffeln, roh/gekocht;klein;60
+Kartoffeln, roh/gekocht;mittel;100
+Kartoffeln, roh/gekocht;groß;180
+Kartoffeln, roh/gekocht;portion;225
+Pommes frites (frittiert);portion;150
+Pommes frites (frittiert);klein;125
+Pommes frites (frittiert);groß;200
+Kartoffelsalat mit Mayo;portion;200
+Kartoffelsalat mit Essig/Öl;portion;200
+Kartoffelpüree (mit Milch/Butter);portion;200
+Bratkartoffeln (mit Fett);portion;200
+Nudeln, trocken (Hartweizen);portion;125
+Nudeln, gekocht;portion;300
+Vollkornnudeln, trocken;portion;125
+Reis, trocken (weiß);portion;75
+Reis, gekocht (weiß);portion;200
+Naturreis, trocken;portion;75
+Spätzle, frisch/gekocht;portion;250
+Haferflocken;portion;50
+Haferflocken;el;8
+Müsli ohne Zucker (Mischung);portion;60
+Knuspermüsli;portion;50
+Cornflakes;portion;40
+Couscous, trocken;portion;75
+Quinoa, trocken;portion;75
+Weizenmehl Type 405;el;10
+Weizenbrötchen;stück;55
+Körnerbrötchen;stück;70
+Vollkornbrötchen;stück;70
+Laugenbrezel;stück;85
+Laugenbrezel;groß;120
+Butterbrezel (mit Butter);stück;100
+Laugenstange;stück;80
+Croissant;stück;60
+Weißbrot;scheibe;25
+Vollkorntoast;scheibe;30
+Mischbrot (Weizen-Roggen);scheibe;45
+Roggenbrot;scheibe;45
+Vollkornbrot;scheibe;50
+Pumpernickel;scheibe;50
+Körnerbrot;scheibe;50
+Dinkelbrot;scheibe;45
+Baguette;stück;250
+Baguette;scheibe;20
+Knäckebrot;scheibe;11
+Knäckebrot;stück;11
+Zwieback;stück;10
+Franzbrötchen;stück;90
+Berliner;stück;80
+Streuselkuchen;stück;110
+Bienenstich;stück;120
+Käsekuchen;stück;130
+Apfelstrudel;stück;150
+Obstkuchen (Hefeteig);stück;120
+Schwarzwälder Kirschtorte;stück;140
+Rührkuchen;stück;70
+Rührkuchen;scheibe;70
+Plunder;stück;90
+Vollmilch 3,5 %;glas;200
+fettarme Milch 1,5 %;glas;200
+Haferdrink (ungesüßt);glas;200
+Naturjoghurt 3,5 %;becher;150
+Naturjoghurt 1,5 %;becher;150
+Fruchtjoghurt 3,5 %;becher;150
+Griechischer Joghurt 10 %;becher;150
+Naturjoghurt 3,5 %;el;25
+Magerquark;el;25
+Magerquark;packung;250
+Magerquark;becher;250
+Speisequark 20 % (Halbfettstufe);packung;250
+Skyr natur;becher;150
+Skyr natur;packung;450
+Hüttenkäse;becher;200
+Hüttenkäse;packung;200
+Schlagsahne 30 %;el;15
+Schlagsahne 30 %;becher;200
+Saure Sahne 10 %;el;20
+Schmand;el;20
+Gouda (48 % Fett i. Tr.);scheibe;20
+Gouda light (30 % i. Tr.);scheibe;20
+Emmentaler;scheibe;20
+Edamer (40 % i. Tr.);scheibe;20
+Tilsiter;scheibe;20
+Camembert;stück;125
+Mozzarella;stück;125
+Mozzarella;packung;125
+Mozzarella light;stück;125
+Feta;packung;200
+Parmesan;el;5
+Frischkäse Doppelrahm;el;20
+Frischkäse light;el;20
+Harzer Käse;packung;200
+Halloumi;packung;225
+Schmelzkäse (Scheiben);scheibe;20
+Hühnerei (ganz, ohne Schale);stück;55
+Hühnerei (ganz, ohne Schale);klein;45
+Hühnerei (ganz, ohne Schale);mittel;53
+Hühnerei (ganz, ohne Schale);groß;60
+Hühnerei (ganz, ohne Schale);xl;68
+Eiklar;stück;33
+Eigelb;stück;18
+Rührei;portion;120
+Hähnchenbrustfilet;stück;170
+Hähnchenbrustfilet;portion;150
+Hähnchenschenkel (mit Haut);stück;150
+Putenbrust;portion;150
+Rindersteak (Hüfte/Rumpsteak);stück;200
+Rinderfilet;stück;180
+Schweineschnitzel;stück;150
+Schweinenacken;stück;180
+Kalbsschnitzel;stück;150
+Schnitzel paniert (gebraten);stück;180
+Cordon bleu (gebraten);stück;200
+Hähnchenbrust (gebraten/gegrillt);stück;130
+Grillhähnchen (mit Haut);portion;250
+Grillhähnchen (mit Haut);halbes;250
+Rinderbraten / Schweinebraten (gegart);scheibe;60
+Rinderbraten / Schweinebraten (gegart);portion;180
+Gemischtes Hack (Rind/Schwein);packung;500
+Rinderhack;packung;500
+Kochschinken;scheibe;20
+Rohschinken (Schwarzwälder, Serrano);scheibe;12
+Putenbrust-Aufschnitt;scheibe;15
+Salami;scheibe;8
+Fleischwurst;scheibe;20
+Mortadella;scheibe;15
+Leberwurst;portion;30
+Teewurst;portion;30
+Leberkäse;scheibe;120
+Leberkäse;portion;150
+Bratwurst (Schwein);stück;120
+Wiener;stück;50
+Wiener;paar;100
+Weißwurst;stück;80
+Weißwurst;paar;160
+Bockwurst;stück;100
+Speck;scheibe;10
+Kassler;scheibe;80
+Frikadelle;stück;90
+Cervelat;stück;100
+Lachs (Filet, roh);stück;125
+Lachs (Filet, roh);portion;150
+Räucherlachs;scheibe;20
+Räucherlachs;packung;100
+Kabeljau;stück;125
+Thunfisch (Dose, im eigenen Saft);dose;140
+Thunfisch (Dose, in Öl, abgetropft);dose;140
+Forelle;stück;200
+Hering;stück;80
+Bismarckhering;stück;80
+Garnelen;portion;100
+Fischstäbchen (zubereitet);stück;28
+Backfisch (paniert, frittiert);stück;150
+Mandeln;handvoll;25
+Walnüsse;handvoll;25
+Haselnüsse;handvoll;25
+Cashews;handvoll;25
+Erdnüsse (geröstet, gesalzen);handvoll;30
+Erdnussbutter;el;16
+Erdnussbutter;tl;6
+Pistazien;handvoll;30
+Studentenfutter;handvoll;30
+Leinsamen;el;10
+Chiasamen;el;12
+Pflanzenöl (Raps, Oliven, Sonnenblume);el;10
+Pflanzenöl (Raps, Oliven, Sonnenblume);tl;4
+Pflanzenöl (Raps, Oliven, Sonnenblume);schuss;10
+Butter;el;15
+Butter;tl;5
+Butter;portion;10
+Margarine;el;15
+Margarine;portion;10
+Mayonnaise 80 %;el;15
+Mayonnaise 80 %;portion;20
+Remoulade;portion;20
+Zucker;el;15
+Zucker;tl;5
+Zucker;stück;3
+Honig;el;20
+Honig;tl;7
+Marmelade;el;20
+Marmelade;tl;8
+Nuss-Nougat-Creme;el;20
+Nuss-Nougat-Creme;tl;8
+Milchschokolade;stück;6
+Milchschokolade;tafel;100
+Milchschokolade;riegel;25
+Zartbitterschokolade 70 %;stück;6
+Zartbitterschokolade 70 %;tafel;100
+Gummibärchen;handvoll;30
+Gummibärchen;packung;200
+Kartoffelchips;handvoll;20
+Kartoffelchips;packung;175
+Butterkekse;stück;8
+Vanilleeis;kugel;60
+Ketchup;el;15
+Ketchup;portion;20
+Senf, mittelscharf;tl;5
+Senf, mittelscharf;portion;15
+Pesto Genovese;el;15
+Hummus;el;20
+Orangensaft;glas;200
+Apfelsaft;glas;200
+Apfelschorle (1:1);glas;250
+Apfelschorle (1:1);flasche;500
+Cola;glas;250
+Cola;dose;330
+Cola;flasche;500
+Cola zero;dose;330
+Energydrink;dose;250
+Bier hell (Pils/Helles/Märzen);flasche;500
+Bier hell (Pils/Helles/Märzen);halbe;500
+Bier hell (Pils/Helles/Märzen);klein;330
+Bier hell (Pils/Helles/Märzen);maß;1000
+Bier hell (Pils/Helles/Märzen);seidel;300
+Bier hell (Pils/Helles/Märzen);krügerl;500
+Bier hell (Pils/Helles/Märzen);stange;200
+Weizenbier;flasche;500
+Weizenbier;glas;500
+Weizenbier;halbe;500
+Radler;flasche;500
+Radler;halbe;500
+Radler;maß;1000
+Alkoholfreies Bier;flasche;500
+Wein, trocken (rot/weiß);glas;200
+Wein, trocken (rot/weiß);achtel;125
+Wein, trocken (rot/weiß);viertel;250
+Wein, trocken (rot/weiß);flasche;750
+Sekt;glas;100
+Sekt;flasche;750
+Spirituosen 40 %;stück;20
+Spirituosen 40 %;glas;20
+Spirituosen 40 %;shot;20
+Spirituosen 40 %;doppelter;40
+Aperol Spritz;glas;250
+Kaffee schwarz;tasse;150
+Kaffee schwarz;becher;250
+Semmelknödel;stück;130
+Kartoffelknödel;stück;100
+Gnocchi;portion;250
+Tortellini, frisch (Käse/Fleisch);portion;250
+Kroketten (gebacken);stück;25
+Rösti (gebraten);portion;200
+Kartoffelpuffer (gebraten);stück;80
+Wrap / Tortilla (Weizen);stück;60
+Fladenbrot;stück;400
+Fladenbrot;viertel;100
+Butterzopf;scheibe;40
+Kornspitz;stück;70
+Eiweißbrot / Low-Carb-Brot;scheibe;40
+Reiswaffeln;stück;8
+Pfannkuchen / Palatschinken;stück;80
+Sachertorte;stück;120
+Linzer Torte;stück;100
+Topfenstrudel;stück;150
+Zwiebelkuchen;stück;180
+Lebkuchen;stück;50
+Spekulatius;stück;10
+Dominosteine;stück;12
+Christstollen;scheibe;50
+Schokoriegel (Karamell/Nougat);stück;50
+Schokoriegel (Karamell/Nougat);riegel;50
+Müsliriegel;stück;25
+Müsliriegel;riegel;25
+Proteinriegel;stück;50
+Proteinriegel;riegel;50
+High-Protein-Pudding;becher;200
+High-Protein-Joghurt / Drink;becher;200
+High-Protein-Joghurt / Drink;flasche;250
+Whey-Proteinpulver;portion;30
+Whey-Proteinpulver;scoop;30
+Whey-Proteinpulver;messlöffel;30
+Veganes Proteinpulver (Erbse/Soja);portion;30
+Veganes Proteinpulver (Erbse/Soja);scoop;30
+Veggie-Burger-Patty;stück;113
+Tofu natur;packung;200
+Bündnerfleisch;scheibe;8
+Eiersalat;portion;80
+Fleischsalat;portion;80
+Apfelmus;portion;100
+Apfelmus;el;20
+Bratensoße;portion;100
+Tzatziki;portion;60
+Kräuterquark;portion;100
+Kaba / Kakao (mit Milch);glas;250
+Kaba / Kakao (mit Milch);tasse;250
+Smoothie (Frucht);flasche;250
+Almdudler / Kräuterlimonade;flasche;500
+Almdudler / Kräuterlimonade;glas;350
+Apfelwein;glas;300
+Apfelwein;schoppen;250
+Federweißer;glas;200
+Mate-Limonade;flasche;500
+Eierlikör;glas;20
+Likör (z. B. Kräuter, Kaffee);glas;20
+Brühe / Suppe klar;teller;250
+Brühe / Suppe klar;tasse;200
+Harzer Käse;portion;100
+Thunfisch (Dose, im eigenen Saft);portion;140
+Hüttenkäse;portion;200
+Feta;portion;75
+Mozzarella;portion;125
+Tofu natur;portion;150
+Linsen, gekocht;portion;200
+Kichererbsen, gekocht;portion;200
+Edamame;portion;100
+Seitan;portion;120
+Tempeh;portion;120
+Räucherlachs;portion;80
+Kochschinken;portion;60
+Gouda (48 % Fett i. Tr.);portion;40
+Emmentaler;portion;40
+Parmesan;portion;20
+High-Protein-Pudding;portion;200
+Skyr natur;portion;150
+Magerquark;portion;250
+Naturjoghurt 1,5 %;portion;150
+Proteinriegel;portion;50
+Bier hell (Pils/Helles/Märzen);stück;500
+Weizenbier;stück;500
+Radler;stück;500
+Alkoholfreies Bier;stück;500
+Wein, trocken (rot/weiß);stück;200
+Sekt;stück;100
+Aperol Spritz;stück;250
+Cola;stück;330
+Cola zero;stück;330
+Apfelschorle (1:1);stück;250
+Orangensaft;stück;200
+Apfelsaft;stück;200
+Kaffee schwarz;stück;150
+Energydrink;stück;250
+Eistee;stück;330
+Almdudler / Kräuterlimonade;stück;350
+Weinschorle / Gespritzter;stück;250
+Weinschorle / Gespritzter;glas;250
+Weinschorle / Gespritzter;viertel;250
+Weinschorle / Gespritzter;achtel;125
+Vollmilch 3,5 %;stück;200
+Kaba / Kakao (mit Milch);stück;250
