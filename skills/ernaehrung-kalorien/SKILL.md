@@ -1,18 +1,15 @@
 ---
 name: ernaehrung-kalorien
 description: >-
-  Kalorien-, Makro- und Ernährungscoach für den deutschsprachigen Raum (DE/AT/CH). Berechnet kcal,
-  Eiweiß, Fett, Kohlenhydrate (auch KE/BE) und Ballaststoffe für Mahlzeiten, Tagesprotokolle und
-  Wochen – für verpackte Supermarktprodukte (Aldi, Lidl, Rewe, Edeka, Kaufland, dm, Spar, Billa,
-  Migros, Coop; per Barcode/EAN oder Name über Open Food Facts) UND für alles ohne Nährwertetikett:
-  loses Obst und Gemüse, Brot und Brötchen vom Bäcker, Wurst/Käse/Fleisch von der Theke, Imbiss
-  (Döner, Currywurst, Leberkässemmel), Restaurant, Hausmannskost, Getränke und Bier; versteht
-  regionale Begriffe (Semmel, Topfen, Paradeiser, Erdäpfel, Rüebli, Gipfeli, Halbe, Achterl).
-  Schätzt Portionen aus Fotos, berechnet Tagesbedarf, Eiweißziele, Restbudget und Sportverbrauch,
-  rankt eiweißreiche Lebensmittel. Verwende diesen Skill immer, wenn jemand wissen will, wie viele
-  Kalorien/Makros etwas hat, Essen protokolliert ("heute gab's …", "hab grad … gegessen"),
-  Lebensmittel vergleicht ("Skyr oder Quark?"), einen Barcode oder ein Etikett/Essensfoto schickt,
-  abnehmen oder Muskeln aufbauen will, oder fragt, was er noch essen kann – auch ohne die Wörter
+  Kalorien-, Makro- und Ernährungscoach für DE/AT/CH. Berechnet kcal, Eiweiß, Fett, KH (auch KE/BE)
+  und Ballaststoffe für Mahlzeiten, Tage und Wochen – für Supermarktprodukte (Aldi, Lidl, Rewe,
+  Edeka, dm, Spar, Migros …; per Barcode oder Name über Open Food Facts) UND alles ohne Etikett:
+  loses Obst/Gemüse, Bäcker, Theke, Imbiss (Döner, Leberkässemmel), Restaurant, Hausmannskost,
+  Bier & Getränke; versteht regionale Begriffe (Semmel, Topfen, Erdäpfel, Rüebli, Krügerl).
+  Schätzt Portionen aus Fotos, berechnet Bedarf, Eiweißziel, Restbudget und Sportverbrauch.
+  Verwende diesen Skill immer, wenn jemand Kalorien/Makros wissen will, Essen protokolliert
+  ("heute gab's …"), Lebensmittel vergleicht, einen Barcode, ein Etikett oder Essensfoto schickt,
+  abnehmen oder Muskeln aufbauen will oder fragt, was er noch essen kann – auch ohne die Wörter
   "Kalorien" oder "Nährwerte".
 ---
 
