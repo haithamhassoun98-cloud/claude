@@ -5,7 +5,7 @@ bls_name_beginnt_mit;einheit;gramm;hinweis
 *;tasse;150;
 *;glas;200;
 *;becher;150;
-Apfel roh;stück;150;mittelgroß, ohne Kerngehäuse ~135 g essbar
+Apfel roh;stück;140;mittelgroß (~155 g ganz), ohne Kerngehäuse
 Apfel roh;klein;110;
 Apfel roh;groß;200;
 Birne roh;stück;160;
@@ -45,9 +45,9 @@ Batate/Süßkartoffel, roh;stück;250;
 Kartoffel;stück;80;mittel (geschält/gegart)
 Kartoffel;klein;50;
 Kartoffel;groß;150;
-Hühnerei;stück;55;Größe M ohne Schale
+Hühnerei;stück;52;Größe M ohne Schale
 Hühnerei;s;45;Größe S ohne Schale
-Hühnerei;m;55;Größe M ohne Schale
+Hühnerei;m;52;Größe M ohne Schale
 Hühnerei;l;63;Größe L ohne Schale
 Hühnerei;xl;70;Größe XL ohne Schale
 Hühnerei Eigelb;stück;18;

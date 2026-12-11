@@ -48,13 +48,15 @@ def pruefen(v):
             else:
                 fehler.append(f"kJ {v['kj']:g} passt nicht zu kcal {v['kcal']:g} (erwartet ≈ {erwartet:.0f} kJ) – "
                               f"eine der beiden Zahlen nochmal ablesen")
+        else:
+            hinweise.append(f"✓ kJ und kcal passen zusammen ({v['kj']:g} kJ ≈ {v['kcal']:g} kcal)")
     elif v.get("kj") is not None and v.get("kcal") is None:
         v["kcal"] = round(v["kj"] / KJ_PRO_KCAL)
         hinweise.append(f"kcal aus kJ berechnet: {v['kj']:g} kJ ÷ 4,184 = {v['kcal']:g} kcal")
     # 2) Teilmengen
-    if None not in (v.get("zucker"), v.get("kh")) and v["zucker"] > v["kh"] + 0.1:
+    if None not in (v.get("zucker"), v.get("kh")) and v["zucker"] > v["kh"]:
         fehler.append(f"Zucker ({v['zucker']:g} g) größer als Kohlenhydrate ({v['kh']:g} g) – Zeilen vertauscht?")
-    if None not in (v.get("gesfett"), v.get("fett")) and v["gesfett"] > v["fett"] + 0.1:
+    if None not in (v.get("gesfett"), v.get("fett")) and v["gesfett"] > v["fett"]:
         fehler.append(f"gesättigte Fettsäuren ({v['gesfett']:g} g) größer als Fett ({v['fett']:g} g) – Zeilen vertauscht?")
     summe = sum(v.get(k) or 0 for k in ("eiweiss", "fett", "kh", "ballaststoffe", "salz", "alkohol"))
     if summe > 102:
@@ -163,8 +165,11 @@ def main():
     status = "FEHLER – bitte die markierten Werte auf dem Foto nochmal prüfen" if fehler else "OK"
     print(f"Prüfung: {status}")
 
-    vals = "/".join(f"{round(v.get(k) or 0, 2):g}" for k in ("kcal", "eiweiss", "fett", "kh", "ballaststoffe"))
-    print(f'→ für naehrwert.py: "{a.name}{(" " + a.marke) if a.marke else ""}:MENGE@{vals}"')
+    vals = "/".join(f"{round(v[k], 2):g}" for k in ("kcal", "eiweiss", "fett", "kh", "ballaststoffe") if v.get(k) is not None)
+    if fehler:
+        print("→ Erst korrigieren, dann rechnen (keine Rechenzeile bei Fehlern).")
+    else:
+        print(f'→ für naehrwert.py: "{a.name}{(" " + a.marke) if a.marke else ""}:MENGE@{vals}#Etikett"')
 
     if a.speichern:
         if fehler and not a.trotzdem:

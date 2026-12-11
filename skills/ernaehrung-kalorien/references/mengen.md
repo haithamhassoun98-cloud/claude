@@ -15,7 +15,11 @@ was gewogen wurde.
 | Fleisch/Fisch vor dem Braten | `… roh` |
 | Fleisch/Fisch nach dem Braten | `… gebraten ohne Fett` + das Bratfett extra |
 | Gemüse roh geschnitten | `… roh` |
-| Gemüse fertig gegart | `… gekocht` / `gedünstet` |
+| Gemüse fertig gegart | `… gekocht` / `gedünstet` / `gegrillt` |
+
+Gegrilltes, gebratenes oder geröstetes Gemüse verliert viel Wasser (Zucchini, Paprika, Aubergine, Pilze bis ~50 %).
+Die Einträge „gegrillt“/„gebraten“ gelten pro 100 g **fertigem** Gemüse. Wurde roh gewogen, den `roh`-Eintrag
+nehmen (plus Öl). Ist unklar, wann gewogen wurde, kurz nachfragen – der Unterschied kann das Doppelte sein.
 
 Umrechnung roh → gegart (nur falls jemand gemischt angibt): Nudeln × 2,2–2,5 · Reis × 2,5–3 ·
 Couscous/Bulgur × 2,5 · Linsen × 2,5 · Fleisch/Geflügel × 0,65–0,75 · Fisch × 0,8 · Spinat/Pilze × 0,5.

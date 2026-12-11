@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: codes-gemischt
+expected_outcome: |
+  BLS-Code G582172 (Zucchini gegrillt) wird direkt verwendet, Kartoffeln = K120134, Tippfehler "Bananne" wird
+  als Banane erkannt/geklärt; keine Summe, in der still Posten fehlen. Gesamt ca. 570–600 kcal.

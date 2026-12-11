@@ -126,11 +126,11 @@ class DB:
         t = q.split()
         out, i = [], 0
         while i < len(t):
-            two = " ".join(t[i:i + 2])
-            if i + 1 < len(t) and two in self.syn:
-                out.append(self.syn[two]); i += 2
-            elif t[i] in self.syn:
-                out.append(self.syn[t[i]]); i += 1
+            for n in (3, 2, 1):   # längste bekannte Wortfolge zuerst
+                ph = " ".join(t[i:i + n])
+                if i + n <= len(t) and ph in self.syn and not self.syn[ph].startswith("?"):
+                    out.append(self.syn[ph]); i += n
+                    break
             else:
                 out.append(t[i]); i += 1
         return " ".join(out)
@@ -292,10 +292,14 @@ def parse_posten(s):
     custom = None
     if "@" in s:
         s, c = s.split("@", 1)
+        quelle = None
+        if "#" in c:
+            c, quelle = c.split("#", 1)
         vals = [num(x, None) for x in c.split("/")]
         if len(vals) < 4 or any(v is None for v in vals[:4]):
-            raise ValueError(f"@-Werte erwartet als kcal/Eiweiß/Fett/KH[/Ballaststoffe] pro 100 g: '{c}'")
+            raise ValueError(f"@-Werte erwartet als kcal/Eiweiß/Fett/KH[/Ballaststoffe][#Quelle] pro 100 g: '{c}'")
         custom = dict(zip(["kcal", "eiweiss", "fett", "kh", "ballaststoffe"], vals))
+        custom["_quelle"] = (quelle or "").strip() or None
     if ":" in s:
         name, menge = s.rsplit(":", 1)
     else:
@@ -306,7 +310,7 @@ def parse_posten(s):
 
 def resolve(db, name, custom):
     if custom:
-        it = {"code": "", "name": name, "quelle": "Etikett/eigene Werte", "portion_g": None}
+        it = {"code": "", "name": name, "quelle": custom.get("_quelle") or "Etikett/eigene Werte", "portion_g": None}
         it.update({k: custom.get(k) for k in KEYS})
         return it, []
     exp = db.expand(name)
@@ -316,12 +320,15 @@ def resolve(db, name, custom):
     if not hits:
         return None, []
     best_s, best = hits[0]
+    if best_s == 99 or best_s == 50:   # exakter BLS-Code bzw. eigenes Produkt
+        return best, []
     if best.get("code") and not any(db._tok_score(t, best["_t"] + [a + b for a, b in zip(best["_t"], best["_t"][1:])]) >= 2.8
                                      for t in toks(db.expand(name)) + toks(name)):
         raise ValueError(f"„{name}“ ist zu allgemein/unklar (bester Treffer wäre „{best['name']}“) – "
                          f"bitte genauer benennen (Sorte, Zubereitung) oder mit `suche` den Code wählen")
     # Alternativen nur zeigen, wenn sie ähnlich gut passen UND andere Werte haben (sonst nur Rauschen)
-    alt = [it for sc, it in hits[1:] if best_s - sc < 0.6 and best.get("kcal") and it.get("kcal") is not None
+    teile = ("eigelb", "eiklar", "pulver")
+    alt = [it for sc, it in hits[1:] if best_s - sc < 0.6 and not any(t in it["_t"] and t not in toks(name) for t in teile) and best.get("kcal") and it.get("kcal") is not None
            and abs(it["kcal"] - best["kcal"]) / max(best["kcal"], 1) > 0.10]
     return best, alt[:3]
 
@@ -336,6 +343,9 @@ def calc(db, posten_list):
         try:
             name, menge, custom = parse_posten(p)
             it, alt = resolve(db, name, custom)
+            if it is None and re.fullmatch(r"\d{8,14}", name):
+                problems.append(f"⚠ EAN {name} nicht in meine_produkte.csv – zuerst `barcode.py {name} --speichern` ausführen")
+                continue
             if it is None:
                 problems.append(f"⚠ NICHT GEFUNDEN: '{name}' – mit `suche` einen BLS-Eintrag wählen, "
                                 f"Barcode/Etikett nutzen oder als \"{name}:MENGE@kcal/E/F/KH\" angeben")
@@ -353,11 +363,12 @@ def calc(db, posten_list):
             continue
         row = {"gruppe": group, "eingabe": name, "name": it["name"], "code": it.get("code", ""),
                "quelle": it["quelle"], "gramm": g, "menge": menge or f"1 {unit}", "hinweis": hint, "einheit": unit,
-               "geschaetzt": est, "fehlend": [],
+               "geschaetzt": est, "fehlend": [], "na": [],
                "alternativen": [f"{a['name']} [{a['code'] or 'eigenes Produkt'}]" for a in alt]}
         for k in KEYS:
             v = it.get(k)
             if v is None:
+                row["na"].append(k)
                 if k in ("kcal", "eiweiss", "fett", "kh"):
                     row["fehlend"].append(k)
                 v = 0.0
@@ -373,7 +384,8 @@ def print_table(rows, a):
             "ballaststoffe": "Ballastst.", "salz": "Salz"}
 
     def cells(d):
-        return [f"{d[c]:.0f}" if c == "kcal" else f1(d[c]) for c in cols] + ([f1(d["kh"] / a.ke_g)] if a.ke else [])
+        na = d.get("na", [])
+        return [("–" if c in na else f"{d[c]:.0f}" if c == "kcal" else f1(d[c])) for c in cols] + ([f1(d["kh"] / a.ke_g)] if a.ke else [])
 
     print("| Lebensmittel [Quelle] | Menge | " + " | ".join(head[c] for c in cols) + (" | KE" if a.ke else "") + " |")
     print("|---|---:|" + "---:|" * (len(cols) + (1 if a.ke else 0)))
@@ -411,11 +423,16 @@ def cmd_mahlzeit(db, a):
     if a.json:
         print(json.dumps({"posten": rows, "probleme": problems}, ensure_ascii=False, indent=1))
         return 0 if rows else 1
+    if problems:
+        print("⚠⚠ UNVOLLSTÄNDIG – diese Posten sind NICHT in der Summe enthalten:\n" + "\n".join(problems) + "\n")
     if rows:
         tot = print_table(rows, a)
+        if problems:
+            print(f"**Summe unvollständig: {len(problems)} Posten fehlen (siehe oben) – erst klären, dann neu rechnen.**")
         k = tot["kcal"] or 1
+        rest = 100 - (4 * tot['eiweiss'] + 9 * tot['fett'] + 4 * tot['kh']) / k * 100
         print(f"\nEnergieverteilung: Eiweiß {4 * tot['eiweiss'] / k * 100:.0f} % · Fett {9 * tot['fett'] / k * 100:.0f} % · "
-              f"KH {4 * tot['kh'] / k * 100:.0f} %")
+              f"KH {4 * tot['kh'] / k * 100:.0f} %" + (f" · Rest {rest:.0f} % (Ballaststoffe, Alkohol, org. Säuren)" if rest >= 3 else ""))
         if a.ke:
             print(f"KE: 1 KE = {a.ke_g:g} g verwertbare Kohlenhydrate (Ballaststoffe nicht eingerechnet)")
         notes = []
@@ -425,8 +442,9 @@ def cmd_mahlzeit(db, a):
                              + (f"; {r['hinweis']}" if r["hinweis"] else "") + ") – abgewogen wird es exakt")
             elif r["hinweis"]:
                 notes.append(f"• {r['eingabe']}: {r['hinweis']}")
-            if r["fehlend"]:
-                notes.append(f"• {r['name']}: keine Angabe für {', '.join(r['fehlend'])} (als 0 gerechnet)")
+            shown = [k for k in r["na"] if k in ("kcal", "eiweiss", "fett", "kh") or getattr(a, {"ballaststoffe": "bs"}.get(k, k), False)]
+            if shown:
+                notes.append(f"• {r['name']}: keine Angabe für {', '.join(shown)} („–“, in der Summe nicht enthalten)")
             if r["code"] and r["alternativen"]:
                 notes.append(f"? „{r['eingabe']}“ → {r['name']} gewählt; ähnlich passend, aber andere Werte: "
                              f"{'; '.join(r['alternativen'])} – bei Bedarf Code direkt angeben")
@@ -441,14 +459,12 @@ def cmd_mahlzeit(db, a):
         quellen = sorted({r["quelle"] for r in rows})
         q = ["Max Rubner-Institut, Bundeslebensmittelschlüssel 4.0 (CC BY 4.0)" if x == QUELLE_BLS else x for x in quellen]
         print("Quellen: " + "; ".join(q))
-    if problems:
-        print("\n" + "\n".join(problems))
     if a.log is not None and rows:
         print("\nProtokollzeilen:\ndatum;mahlzeit;lebensmittel;code;gramm;" + ";".join(KEYS))
         for r in rows:
             print(";".join([a.datum or "", a.log or r["gruppe"], r["name"], r["code"], f"{r['gramm']:.0f}"]
                            + [f"{r[k]:.1f}" for k in KEYS]))
-    return 1 if problems and not rows else 0
+    return 1 if problems else 0
 
 
 def fmt_vals(it):

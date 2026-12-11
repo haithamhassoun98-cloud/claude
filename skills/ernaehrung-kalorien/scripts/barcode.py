@@ -201,7 +201,8 @@ def to_text(r):
         lines.append("  (Open Food Facts ist eine Community-Datenbank: bei Rezepturänderungen kann das Etikett abweichen)")
     if p.get("kcal") is not None:
         short = (r["name"] + (" " + r["marke"] if r["marke"] else ""))[:45].replace(":", " ")
-        vals = "/".join(f"{round(p.get(k) or 0, 2):g}" for k in ("kcal", "eiweiss", "fett", "kh", "ballaststoffe"))
+        vals = "/".join(f"{round(p[k], 2):g}" for k in ("kcal", "eiweiss", "fett", "kh", "ballaststoffe") if p.get(k) is not None)
+        vals += "#" + ("Open Food Facts" if "Open Food Facts" in r["quelle"] else "eigene Produktliste")
         lines.append(f'  → für naehrwert.py: "{short}:MENGE@{vals}"' + (f"  (1 Portion = {r['portion_g']:g} g)"
                                                                        if r.get("portion_g") else ""))
     return "\n".join(lines)
@@ -296,6 +297,9 @@ def main():
                       f"versuchen oder Nährwerttabelle fotografieren.")
                 rc = 2
                 continue
+        if r is None and a.offline:
+            print("  Nicht in meine_produkte.csv (offline – Open Food Facts nicht abgefragt).")
+            continue
         if r is None:
             print("  Produkt nicht gefunden (weder in meine_produkte.csv noch bei Open Food Facts). "
                   "→ Nährwerttabelle fotografieren; mit etikett.py --ean " + code + " --speichern erfassen.")

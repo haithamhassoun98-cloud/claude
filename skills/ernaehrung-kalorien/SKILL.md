@@ -51,6 +51,9 @@ python3 scripts/naehrwert.py mahlzeit "Haferflocken:60g" "Milch:200ml" "Banane:1
   lässt sich direkt angeben.
 - `⚠ … zu allgemein` (Käse, Wurst, Fisch, Nüsse, Müsli …): Sorte erfragen oder eine Sorte annehmen und
   die Annahme nennen.
+- Steht `⚠⚠ UNVOLLSTÄNDIG` über der Tabelle, fehlen Posten in der Summe: klären und neu rechnen,
+  **nie** eine unvollständige Summe als Ergebnis nennen. Eine EAN funktioniert in `mahlzeit` nur, wenn das Produkt
+  gespeichert ist; sonst zuerst `barcode.py`.
 - `⚠ NICHT GEFUNDEN`: Mit `suche` und einem anderen Wort probieren (`--gruppe obst|gemuese|fleisch|fisch|milch_kaese|…`).
   Bei Markenprodukten Barcode oder Etikett nutzen.
 - `ranking --gruppe gemuese --nach eiweiss|eiweiss_pro_100kcal|ballaststoffe|kcal_niedrig|zucker_niedrig [--roh]`
@@ -71,8 +74,9 @@ So gehst du bei einem Barcode-Foto vor:
 2. Die Prüfziffer muss stimmen (`✓`). Bei `✗` die Ziffern nochmal genau ansehen statt zu raten; oft
    verwechselt werden 1/7, 3/8, 5/6 und 0/8. Ist genau eine Stelle unlesbar, dort `?` einsetzen.
 3. Produkt gefunden: Werte pro 100 g und pro Portion übernehmen. Zum Rechnen die ausgegebene Zeile
-   `"Produkt:MENGE@kcal/E/F/KH/Bst"` mit der echten Menge an `naehrwert.py mahlzeit` geben. Mit `--speichern`
-   kommt das Produkt in die eigene Liste.
+   `"Produkt:MENGE@kcal/E/F/KH/Bst#Quelle"` mit der echten Menge an `naehrwert.py mahlzeit` geben (die Quelle
+   nach `#` erscheint in der Tabelle). Mit `--speichern` kommt das Produkt in die eigene Liste – das tun,
+   wenn jemand das Produkt öfter isst oder darum bittet.
 4. Nicht gefunden, unvollständig oder ein Code, der mit 2… beginnt (Waage/Theke): um ein Foto der
    **Nährwerttabelle** bitten → Abschnitt 3.
 5. Open Food Facts ist eine Community-Datenbank. Meldet das Skript einen Widerspruch oder hat der Nutzer
@@ -85,6 +89,7 @@ Details, Sonderfälle und Ländercodes: `references/etikett-und-barcode.md`.
 1. Werte aus der Spalte **pro 100 g / 100 ml** ablesen: Energie kJ und kcal, Fett, davon gesättigte
    Fettsäuren, Kohlenhydrate, davon Zucker, Ballaststoffe, Eiweiß, Salz. Dazu Portionsgröße, Produktname,
    Marke und, falls sichtbar, die EAN. Was nicht sicher lesbar ist, nicht raten, sondern nachfragen.
+   Fehlen Marke oder EAN auf dem Foto, trotzdem rechnen und speichern; anbieten, sie später zu ergänzen.
 2. **Immer prüfen lassen:**
    ```bash
    python3 scripts/etikett.py --name "Skyr" --marke Milsani --ean 4061458229838 \
