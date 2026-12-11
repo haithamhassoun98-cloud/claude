@@ -12,8 +12,7 @@
 - DGE-Referenz: 0,8 g/kg (ab 65 J.: 1,0 g/kg). Für Kraftsport/Diät: 1,6–2,2 g/kg.
 - Verteilt auf 3–4 Mahlzeiten mit je 25–40 g ist sinnvoller als alles auf einmal.
 - Fett: mind. 20–25 % der Energie (Hormone, fettlösliche Vitamine). Ballaststoffe: ≥ 30 g/Tag (DGE).
-- Eiweißdichte Lebensmittel finden: `naehrwert.py ranking --nach eiweiss_pro_100kcal`
-- Was passt noch rein: `naehrwert.py rest --kcal <rest> --eiweiss <rest>`
+- Eiweißreiche Lebensmittel finden: `naehrwert.py ranking --nach eiweiss_pro_100kcal --gruppe milch_kaese` (oder fleisch, fisch, huelsenfruechte_nuesse …)
 
 ## Sport: Kalorienverbrauch grob schätzen
 kcal ≈ MET × Körpergewicht (kg) × Stunden. Fitnessuhren überschätzen oft um 20–40 %.

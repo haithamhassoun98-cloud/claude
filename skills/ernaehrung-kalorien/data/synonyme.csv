@@ -1,0 +1,169 @@
+alltagswort;bls_suchbegriff
+brokkoli;broccoli
+karotte;karotte/möhre
+karotten;karotte/möhre
+möhre;karotte/möhre
+möhren;karotte/möhre
+mohrrübe;karotte/möhre
+haferflocken;hafer flocken
+haferflocke;hafer flocken
+nudeln;teigwaren eifrei
+nudel;teigwaren eifrei
+pasta;teigwaren eifrei
+spaghetti;teigwaren eifrei
+penne;teigwaren eifrei
+vollkornnudeln;vollkornteigwaren eifrei
+eiernudeln;eierteigwaren
+ei;hühnerei
+eier;hühnerei
+eiweiß;hühnerei eiklar
+eiklar;hühnerei eiklar
+eigelb;hühnerei eigelb
+hähnchenbrust;hähnchen brustfilet
+hähnchenbrustfilet;hähnchen brustfilet
+hühnerbrust;hähnchen brustfilet
+hühnchenbrust;hähnchen brustfilet
+hühnchen;hähnchen ganz
+huhn;hähnchen ganz
+putenbrust;pute brust
+putenbrustfilet;pute brust
+putenschnitzel;pute brust
+rinderhack;rind hackfleisch
+rinderhackfleisch;rind hackfleisch
+schweinehack;schwein hackfleisch
+gemischtes hack;rind/schwein hackfleisch
+hackfleisch gemischt;rind/schwein hackfleisch
+schweineschnitzel;schwein schnitzel
+schweinefilet;schwein filet
+rinderfilet;rind filet
+rindersteak;rind hüfte
+rumpsteak;rind roastbeef
+lachsfilet;lachs
+quark;speisequark magerstufe
+magerquark;speisequark magerstufe
+skyr;skyr
+hüttenkäse;körniger frischkäse
+naturjoghurt;joghurt mild mind 3,5
+reis;reis poliert
+basmati;reis poliert
+basmatireis;reis poliert
+naturreis;reis unpoliert
+vollkornreis;reis unpoliert
+kartoffeln;kartoffel
+kartoffel;kartoffel
+pellkartoffeln;kartoffel ungeschält gekocht
+salzkartoffeln;kartoffel geschält gekocht
+süßkartoffeln;süßkartoffel
+tomaten;tomate
+gurken;gurke
+salatgurke;gurke
+paprika;gemüsepaprika rot
+zwiebeln;speisezwiebel
+champignons;champignon
+pilze;champignon
+erdbeeren;erdbeere
+himbeeren;himbeere
+heidelbeeren;heidelbeere
+blaubeeren;heidelbeere
+weintrauben;weintraube
+trauben;weintraube
+kirschen;süßkirsche
+äpfel;apfel
+birnen;birne
+bananen;banane
+orangen;orange
+apfelsine;orange
+mandarinen;mandarine
+walnüsse;walnuss
+haselnüsse;haselnuss
+mandeln;mandel süß
+erdnüsse;erdnuss geröstet
+cashews;cashewkern
+cashew;cashewkern
+kichererbsen;kichererbse
+linsen;linse reif
+bohnen;bohne grün
+grüne bohnen;bohne grün
+kidneybohnen;kidneybohne
+erbsen;erbse grün
+mais;zuckermais
+olivenöl;olivenöl
+rapsöl;rapsöl
+öl;rapsöl
+milch;vollmilch frisch
+vollmilch;vollmilch frisch
+fettarme milch;milch fettarm
+toast;weizentoastbrot
+toastbrot;weizentoastbrot
+brötchen;weizenbrötchen
+vollkornbrot;roggenvollkornbrot
+zucker;zucker weiß
+honig;honig
+zwiebel;speisezwiebel
+erdnuss;erdnuss geröstet
+linse;linse reif
+bohne;bohne grün
+weiße bohnen;gartenbohne reif
+erbse;erbse grün
+vollkorntoast;weizenvollkorntoastbrot
+butter;butter mild gesäuert
+frischkäse;frischkäsezubereitung natur mind 60
+sahne;schlagsahne mind 30
+schlagsahne;schlagsahne mind 30
+cola;colagetränk koffeinhaltig
+cola zero;colagetränk koffeinhaltig süßungsmitteln
+bier;pilsner bier
+pils;pilsner bier
+wein;weißwein trocken
+weißwein;weißwein trocken
+rotwein;rotwein trocken
+mehl;weizen mehl type 405
+weizenmehl;weizen mehl type 405
+dinkelmehl;dinkel mehl type 630
+rosinen;rosine
+marmelade;konfitüre extra
+konfitüre;konfitüre extra
+nutella;nuss nougat creme
+nuss-nougat-creme;nuss nougat creme
+lauch;porree
+wasser;mineralwasser still
+haferdrink;haferdrink ungesüßt
+sojadrink;sojadrink ungesüßt
+mandeldrink;mandeldrink ungesüßt
+kürbis;kürbis hokkaido
+hafermilch;haferdrink ungesüßt
+sojamilch;sojadrink ungesüßt
+mandelmilch;mandeldrink ungesüßt
+orangensaft;orangensaft
+apfelsaft;apfelsaft
+sellerie;knollensellerie
+staudensellerie;bleichsellerie
+fenchel;gemüsefenchel
+kirschtomaten;tomate roh
+cherrytomaten;tomate roh
+cocktailtomaten;tomate roh
+dose;konserve
+glas;konserve
+hähnchen;hähnchen ganz
+brot;weizenmischbrot
+mischbrot;weizenmischbrot
+schinken;schwein kochschinken
+kochschinken;schwein kochschinken
+thunfisch dose;thunfisch eigenen saft konserve
+thunfisch konserve;thunfisch eigenen saft konserve
+käse;?Sorte angeben (z. B. Gouda, Emmentaler, Edamer, Mozzarella, Feta, Parmesan, Camembert) – Fettstufe ändert die Werte stark
+wurst;?Sorte angeben (z. B. Salami, Kochschinken, Lyoner/Fleischwurst, Bierschinken, Leberwurst)
+aufschnitt;?Sorte angeben (z. B. Salami, Kochschinken, Putenbrust-Aufschnitt)
+fleisch;?Tierart und Teilstück angeben (z. B. Rind Hüfte, Schwein Schnitzel, Hähnchen Brustfilet)
+fisch;?Fischart angeben (z. B. Lachs, Kabeljau, Seelachs, Thunfisch, Forelle)
+obst;?Sorte angeben
+gemüse;?Sorte angeben
+salat;?Sorte und Dressing angeben (z. B. Eisbergsalat, Feldsalat, Rucola + Öl/Dressing extra)
+nüsse;?Sorte angeben (z. B. Walnuss, Haselnuss, Mandeln, Cashews, Erdnüsse)
+kuchen;?Sorte angeben oder Etikett/Rezept nutzen
+müsli;?Etikett/Barcode nutzen oder Mischung angeben – Müslis unterscheiden sich stark
+saft;?Sorte angeben (z. B. Orangensaft, Apfelsaft)
+schokolade;?Sorte angeben (Vollmilch-, Zartbitter-, weiße Schokolade) – bei Markenprodukt Barcode
+apfelschorle;fruchtsaftschorle apfel
+schorle;fruchtsaftschorle apfel
+latte;latte macchiato

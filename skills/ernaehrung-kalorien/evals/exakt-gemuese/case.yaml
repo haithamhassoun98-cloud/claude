@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: exakt-gemuese
+expected_outcome: |
+  BLS-Werte: Broccoli gedünstet, Hähnchen Brustfilet roh (da roh gewogen), Reis roh (trocken), Olivenöl 10 g.
+  Summe ca. 610-650 kcal, ca. 57 g Eiweiß. Quelle BLS 4.0 (MRI) genannt.

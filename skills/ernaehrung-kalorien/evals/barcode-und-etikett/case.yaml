@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: barcode-und-etikett
+expected_outcome: |
+  Skyr per EAN gefunden (~93 kcal, ~16 g Eiweiß für 150 g). Beim Müsliriegel fällt auf, dass Zucker > KH
+  und die Energie nicht zu den Makros passt (KH vermutlich 61 statt 6,1) – Nachfrage/Korrektur statt blind rechnen.
